@@ -1,0 +1,8 @@
+data/raw/*.csv
+data/processed/cleaned_merged.csv
+data/processed/df_model.csv
+data/processed/train_set.csv
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
